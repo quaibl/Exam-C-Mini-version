@@ -10,7 +10,7 @@
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "ft_list.h"
+#include "list.h"
 
 /* static void swap_data(t_list *a, t_list *b)
 {
@@ -50,7 +50,7 @@ t_list *sort_list(t_list *lst, int (*cmp)(int, int))
 
 static void swap_lst(t_list *a, t_list *b)
 {
-	void *tmp;
+	int tmp;
 
 	tmp = a->data;
 	a->data = b->data;
@@ -70,7 +70,7 @@ t_list *sort_list(t_list *lst, int (*cmp)(int, int))
 		curr = lst;
 		while (curr && curr->next)
 		{
-			if (cmp(*(int *)curr->data, *(int *)curr->next->data) > 0)
+			if (!cmp(curr->data, curr->next->data))
 			{
 				swap_lst(curr, curr->next);
 				swapped = 1;

@@ -14,13 +14,13 @@
 int *ft_range(int start, int end)
 {
     int *tab;
-    int size;
-    int i;
+    long size;
+    long i;
 
     if (start <= end)
-        size = end - start + 1;
+        size = (long)end - start + 1;
     else
-        size = start - end + 1;
+        size = (long)start - end + 1;
     tab = malloc(sizeof(int) * size);
     if (!tab)
         return (NULL);

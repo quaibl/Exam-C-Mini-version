@@ -31,7 +31,7 @@ void ft_list_remove_if(t_list **begin_list, void *data_ref, int (*cmp)())
                 previous->next = next;
             else
                 *begin_list = next;
-                free(current);
+            free(current);
         }
         else
             previous =current;
@@ -39,8 +39,7 @@ void ft_list_remove_if(t_list **begin_list, void *data_ref, int (*cmp)())
     }
 }
 
-
-
+/* Alternative solution
 static void remove_node(t_list **lst)
 {
 	t_list *tmp;
@@ -66,7 +65,4 @@ void ft_list_remove_if(t_list **begin_list, void *data_ref,
 			current = &(*current)->next;
 	}
 }
-
-
-
-
+*/

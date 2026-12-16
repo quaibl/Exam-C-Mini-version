@@ -30,4 +30,10 @@ write(1, s1, i);
     
 }
 
-
+int main(int ac, char **av)
+{
+    if (ac == 3)
+        ft_wdmatch(av[1], av[2]);
+    write(1, "\n", 1);
+    return (0);
+}

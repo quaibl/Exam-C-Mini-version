@@ -30,7 +30,8 @@ int main(int ac, char **av)
 
     
 
-    if (ac == 4)
+    if (ac == 4 && av[2][0] && av[3][0]
+        && !av[2][1] && !av[3][1])
     {
     search_and_replace(av[1], av[2][0], av[3][0]);
     i = 0;
@@ -64,7 +65,8 @@ void search_and_replace(char *str, char c1, char c2)
 
 int main(int ac, char **av)
 {
-    if (ac == 4)
+    if (ac == 4 && av[2][0] && av[3][0]
+        && !av[2][1] && !av[3][1])
         search_and_replace(av[1], av[2][0], av[3][0]);
     write(1, "\n", 1);
     return (0);

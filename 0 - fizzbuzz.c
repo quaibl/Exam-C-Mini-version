@@ -16,7 +16,7 @@
     write(1, &c, 1);
 }
  
-int ft_putnbr(int nbr)
+void ft_putnbr(int nbr)
 {
     long l;
     l = nbr;
@@ -41,7 +41,7 @@ int main(void)
 {
     int i;
 
-    i = 0;
+    i = 1;
     while ( i <= 100)
     {
         if (i % 5 == 0 && i % 3 == 0)
@@ -71,7 +71,7 @@ void ft_putnbr(int nbr)
 
 
     n = nbr;
-    while (n >= 10)
+    if (n >= 10)
         ft_putnbr(n / 10);
     ft_putchar(n % 10 + '0');
 }
@@ -80,16 +80,16 @@ int main(void)
 {
     int i;
 
-    i = 0;
+    i = 1;
 
     while (i <= 100)
     {
         if ( i % 15 == 0)
-            write(1, "FIZZBUZZ", 8);
-        else if (i % 3)
-            write(1, "FIZZ", 4);
+            write(1, "fizzbuzz", 8);
+        else if (i % 3 == 0)
+            write(1, "fizz", 4);
         else if (i % 5 == 0)
-            write(1, "BUZZ", 4);
+            write(1, "buzz", 4);
         else
             ft_putnbr(i);
         write(1, "\n", 1);
