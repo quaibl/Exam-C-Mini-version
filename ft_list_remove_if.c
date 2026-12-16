@@ -2,7 +2,7 @@
 /*                                                                            */
 /*                                                        :::      ::::::::   */
 /*   ft_list_remove_if.c                                :+:      :+:    :+:   */
-/*                                                    +:+ +:+         +:+     */
+
 /*   By: mquaibl <mquaibl@learner.42.tech>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026-12-03 09:01:10 by mquaibl           #+#    #+#             */
@@ -17,7 +17,7 @@ void ft_list_remove_if(t_list **begin_list, void *data_ref, int (*cmp)())
     t_list *current;
     t_list *previous;
     t_list *next;
-    
+
     if(!begin_list)
         return;
     current = *begin_list;

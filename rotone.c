@@ -2,7 +2,7 @@
 /*                                                                            */
 /*                                                        :::      ::::::::   */
 /*   rotone.c                                           :+:      :+:    :+:   */
-/*                                                    +:+ +:+         +:+     */
+
 /*   By: mquaibl <mquaibl@learner.42.tech>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026-11-26 10:02:57 by mquaibl           #+#    #+#             */
@@ -14,7 +14,7 @@
 void rotone(char *str)
 {
     int i;
-    
+
     i = 0;
     while (str[i])
     {
@@ -23,7 +23,7 @@ void rotone(char *str)
     else if (str[i] == 'z' || str[i] == 'Z')
         str[i] -= 25;
     write(1, &str[i], 1);
-    i++; 
+    i++;
     }
 }
 
@@ -32,6 +32,6 @@ int main(int argc, char **argv)
     if (argc == 2)
         rotone(argv[1]);
     write(1, "\n", 1);
-    return 
+    return
     (0);
 }

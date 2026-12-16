@@ -1,23 +1,30 @@
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                        :::      ::::::::   */
-/*   ft_strcmp.c                                        :+:      :+:    :+:   */
-/*                                                    +:+ +:+         +:+     */
+/*   ft_putstr.c                                         :+:      :+:    :+:   */
+
 /*   By: mquaibl <mquaibl@learner.42.tech>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026-12-03 13:17:56 by mquaibl           #+#    #+#             */
-/*   Updated: 2026-12-03 13:17:56 by mquaibl          ###   ########.fr       */
+/*   Created: 2026-12-02 16:13:12 by mquaibl           #+#    #+#             */
+/*   Updated: 2026-12-02 16:13:12 by mquaibl          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-int    ft_strcmp(char *s1, char *s2)
+#include <unistd.h>
+
+void ft_putchar(char c)
+{
+    write(1, &c, 1);
+}
+
+void ft_putstr(char *str)
 {
     int i;
 
     i = 0;
-    while (s1[i] && s1[i] == s2[i])
+    while ((str[i]))
+    {
+        ft_putchar(str[i]);
         i++;
-    return ((unsigned char)s1[i] - (unsigned char)s2[i]);
+    }
 }
-
-

@@ -2,7 +2,7 @@
 /*                                                                            */
 /*                                                        :::      ::::::::   */
 /*   ft_strrev.c                                        :+:      :+:    :+:   */
-/*                                                    +:+ +:+         +:+     */
+
 /*   By: mquaibl <mquaibl@learner.42.tech>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026-12-02 16:16:37 by mquaibl           #+#    #+#             */
@@ -44,5 +44,3 @@ char	*ft_strrev(char *str)
 	}
 	return (str);
 }
-
-

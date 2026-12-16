@@ -1,26 +1,21 @@
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                        :::      ::::::::   */
-/*   ft_list_size.c                                     :+:      :+:    :+:   */
-/*                                                    +:+ +:+         +:+     */
+/*   ft_strlen.c                                        :+:      :+:    :+:   */
+
 /*   By: mquaibl <mquaibl@learner.42.tech>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026-12-03 08:48:50 by mquaibl           #+#    #+#             */
-/*   Updated: 2026-12-03 08:48:50 by mquaibl          ###   ########.fr       */
+/*   Created: 2026-12-01 08:37:06 by mquaibl           #+#    #+#             */
+/*   Updated: 2026-12-01 08:37:06 by mquaibl          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "ft_list.h"
-
-int	ft_list_size(t_list *begin_list)
+int ft_strlen(char *str)
 {
     int i;
 
     i = 0;
-    while (begin_list)
-    {
+    while (str[i])
         i++;
-        begin_list = begin_list->next;
-    }
     return (i);
 }

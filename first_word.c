@@ -1,39 +1,40 @@
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                        :::      ::::::::   */
-/*   ft_wdmatch.c                                       :+:      :+:    :+:   */
-/*                                                    +:+ +:+         +:+     */
+/*   first_word.c                                       :+:      :+:    :+:   */
+
 /*   By: mquaibl <mquaibl@learner.42.tech>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026-12-02 12:08:58 by mquaibl           #+#    #+#             */
-/*   Updated: 2026-12-02 12:08:58 by mquaibl          ###   ########.fr       */
+/*   Created: 2026-11-26 08:58:11 by mquaibl           #+#    #+#             */
+/*   Updated: 2026-11-26 08:58:11 by mquaibl          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
+
 #include <unistd.h>
 
-void ft_wdmatch(char *s1, char *s2)
+int blank(char c)
 {
-   int i;
-   int j;
-
-   i = 0;
-   j = 0;
-
-while (s1[i] && s2[j])
-{
-    if (s1[i] == s2[j])
-        i++;
-    j++;
+    return ((c == ' ' || c == '\t'));
 }
-if (s1[i]== '\0')
-write(1, s1, i);
-    
+
+void first_word(char *s)
+{
+    int i;
+
+    i = 0;
+    while(blank(s[i]))
+        i++;
+    while (s[i] && !blank(s[i]))
+    {
+        write(1, &s[i], 1);
+        i++;
+    }
 }
 
 int main(int ac, char **av)
 {
-    if (ac == 3)
-        ft_wdmatch(av[1], av[2]);
+    if (ac == 2)
+            first_word(av[1]);
     write(1, "\n", 1);
     return (0);
 }

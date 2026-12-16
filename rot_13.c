@@ -2,7 +2,7 @@
 /*                                                                            */
 /*                                                        :::      ::::::::   */
 /*   rot_13.c                                           :+:      :+:    :+:   */
-/*                                                    +:+ +:+         +:+     */
+
 /*   By: mquaibl <mquaibl@learner.42.tech>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026-11-30 12:48:34 by mquaibl           #+#    #+#             */
@@ -13,10 +13,10 @@
 
 /* void rot13(char c)
 {
-    if ((c >= 'a' && c <= 'm') 
+    if ((c >= 'a' && c <= 'm')
     || (c >= 'A' && c <= 'M') )
         c = c + 13;
-    else if ((c >= 'n' && c <= 'z') 
+    else if ((c >= 'n' && c <= 'z')
     || (c >= 'N' && c <= 'Z') )
         c = c - 13;
     write(1, &c, 1);
@@ -40,9 +40,6 @@ int main(int ac, char **av)
 }
  */
 
-
-
-
 void rot_13(char *s)
 {
     int i;
@@ -57,7 +54,7 @@ void rot_13(char *s)
         write(1, &s[i], 1);
         i++;
     }
-    
+
 }
 
 int main(int ac, char **av)

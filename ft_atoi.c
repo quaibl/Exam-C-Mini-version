@@ -2,14 +2,13 @@
 /*                                                                            */
 /*                                                        :::      ::::::::   */
 /*   ft_atoi.c                                          :+:      :+:    :+:   */
-/*                                                    +:+ +:+         +:+     */
+
 /*   By: mquaibl <mquaibl@learner.42.tech>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026-11-26 11:01:04 by mquaibl           #+#    #+#             */
 /*   Updated: 2026-11-26 11:01:04 by mquaibl          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
-
 
 int blank(char c)
 {
@@ -22,7 +21,6 @@ int ft_sign(char c)
         return (-1);
     return (1);
 }
-
 
 int	ft_atoi(const char *str)
 {
