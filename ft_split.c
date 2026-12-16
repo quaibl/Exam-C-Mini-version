@@ -46,11 +46,3 @@ char **split(char *str)
     tab[j] = NULL;
     return (tab);
 }
-
-
-
-char	**ft_split(char *str)
-{
-	
-}
-
