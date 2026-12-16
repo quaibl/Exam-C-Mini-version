@@ -12,16 +12,6 @@
 
 #include <unistd.h>
 
-/* void reverse(char c)
-{
-    if (c >= 'a' && c <= 'z')
-        c = c - 32;
-    else if (c >= 'A' && c <= 'Z')
-        c = c + 32;
-    write(1, &c, 1);
-
-}
- */
 void reverses(char *str)
 {
     int i;
